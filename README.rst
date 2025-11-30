@@ -28,3 +28,6 @@ Licence
 -------
 
 This project is licensed under the MIT licence.
+**If you face build errors**, try cleaning cached files:
+```bash
+npm cache clean --force
